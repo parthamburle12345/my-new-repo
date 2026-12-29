@@ -1,5 +1,5 @@
-def main():
-    print("Hello from my-new-repo!")
+def greet(name: str) -> str:
+    return f"Hello, {name}!"
 
 if __name__ == "__main__":
-    main()
+    print(greet("Parth"))
